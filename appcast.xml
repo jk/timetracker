@@ -1,0 +1,19 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>TimeTracker</title>
+        <item>
+            <title>0.3.0</title>
+            <pubDate>Fri, 18 Dec 2026 17:26:20 +0100</pubDate>
+            <link>https://github.com/jk/timetracker/releases</link>
+            <sparkle:version>78</sparkle:version>
+            <sparkle:shortVersionString>0.3.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[### Hinzugefügt
+
+- TimeTracker sieht einmal am Tag nach neuen Versionen und installiert sie nach deiner Zustimmung; „Nach Updates suchen …“ im App-Menü prüft sofort, und in den Einstellungen lässt sich die automatische Suche abschalten.
+]]></description>
+            <enclosure url="https://github.com/jk/timetracker/releases/download/v0.3.0/TimeTracker-0.3.0-78.dmg" length="8008974" type="application/octet-stream" sparkle:edSignature="Sdw8lHDTZjSw/ZQDlMK0gKEJdW7GwbDkzEfG0Z+MVMJZO66SM0g7ESWYCmyma/KpqqAvEyK1WQ9OQn9gQ/SjAg=="/>
+        </item>
+    </channel>
+</rss>
