@@ -1,9 +1,24 @@
-<?xml version="1.0" standalone="yes"?><!-- sparkle-sign-warning:
+<?xml version="1.0" standalone="yes"?>
+<!-- sparkle-sign-warning:
 IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
---><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+-->
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <title>TimeTracker</title>
         <sparkle:bundleIdentifier>io.kohl.timetracker</sparkle:bundleIdentifier>
+        <item>
+            <title>0.4.0</title>
+            <pubDate>Fri, 18 Dec 2026 18:13:31 +0100</pubDate>
+            <link>https://github.com/jk/timetracker/releases</link>
+            <sparkle:version>82</sparkle:version>
+            <sparkle:shortVersionString>0.4.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[### Geändert
+
+- Die Einstellungen sind neu gestaltet: Bereiche wie Allgemein, Erinnerungen, Vorlagen, Kontingente, Kategorien, Konto und Updates wählst du jetzt über Symbole in der Leiste oben, und das Erscheinungsbild suchst du anhand kleiner Vorschaubilder aus.
+]]></description>
+            <enclosure url="https://github.com/jk/timetracker/releases/download/v0.4.0/TimeTracker-0.4.0.dmg" length="8049934" type="application/octet-stream" sparkle:edSignature="BIDOVCnGA6Vm3L1GJlwpU9PTdVKoLdDhg4xbGqSmYXtkDo1PYz7tKIrlEKzfBq6FshhmxOQU9iWzo73m68giDw=="/>
+        </item>
         <item>
             <title>0.3.1</title>
             <pubDate>Fri, 18 Dec 2026 18:02:37 +0100</pubDate>
@@ -15,7 +30,7 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 
 - Die Liste der Updates und ihre Versionshinweise sind jetzt signiert: TimeTracker bietet nur noch Updates an, deren Angaben nachweislich aus der offiziellen Quelle stammen, und prüft jedes Update vor dem Entpacken.
 ]]></description>
-            <enclosure url="https://github.com/jk/timetracker/releases/download/v0.3.1/TimeTracker-0.3.1.dmg" length="8008973" type="application/octet-stream" sparkle:edSignature="+Eia4iXu031Jj/BlTVFMg33SsTObGUsQO/hvUq296CysisFV+1R83PIsoM1nUc6BNX2K9jl8nq1XclKkDtnWCQ=="></enclosure>
+            <enclosure url="https://github.com/jk/timetracker/releases/download/v0.3.1/TimeTracker-0.3.1.dmg" length="8008973" type="application/octet-stream" sparkle:edSignature="+Eia4iXu031Jj/BlTVFMg33SsTObGUsQO/hvUq296CysisFV+1R83PIsoM1nUc6BNX2K9jl8nq1XclKkDtnWCQ=="/>
         </item>
         <item>
             <title>0.3.0</title>
@@ -28,10 +43,11 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 
 - TimeTracker sieht einmal am Tag nach neuen Versionen und installiert sie nach deiner Zustimmung; „Nach Updates suchen …“ im App-Menü prüft sofort, und in den Einstellungen lässt sich die automatische Suche abschalten.
 ]]></description>
-            <enclosure url="https://github.com/jk/timetracker/releases/download/v0.3.0/TimeTracker-0.3.0-78.dmg" length="8008974" type="application/octet-stream" sparkle:edSignature="Sdw8lHDTZjSw/ZQDlMK0gKEJdW7GwbDkzEfG0Z+MVMJZO66SM0g7ESWYCmyma/KpqqAvEyK1WQ9OQn9gQ/SjAg=="></enclosure>
+            <enclosure url="https://github.com/jk/timetracker/releases/download/v0.3.0/TimeTracker-0.3.0-78.dmg" length="8008974" type="application/octet-stream" sparkle:edSignature="Sdw8lHDTZjSw/ZQDlMK0gKEJdW7GwbDkzEfG0Z+MVMJZO66SM0g7ESWYCmyma/KpqqAvEyK1WQ9OQn9gQ/SjAg=="/>
         </item>
     </channel>
-</rss><!-- sparkle-signatures:
-edSignature: nsdPlqtqpNqhtCltkwRoSdx+aUULOh7PIQjROzN7zlteIjEsTedVNPwjOeoRDNZBL2j54kjBCvmnNG7EEF3HAg==
-length: 2514
+</rss>
+<!-- sparkle-signatures:
+edSignature: /UNm6h+O9Xg3D6yNFyTNgr8li5G2mPExhZ89BbFBjm6jPWlw2HEegWL/1GlEMtlZc6s6yQ0/YxXd5rtgVEPDBQ==
+length: 3510
 -->
